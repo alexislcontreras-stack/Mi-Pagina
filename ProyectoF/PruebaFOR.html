@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Inscripcion Universidad</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+.form-container{
+    width: 500px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align: center;
+    color: #0b2c57;
+}
+
+label{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button{
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #0b2c57;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #154a8a;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="form-container">
+    <h2>Formulario de Inscripcion</h2>
+
+    <form>
+        <label>Nombre completo</label>
+        <input type="text" placeholder="Tu nombre completo" required>
+
+        <label>Correo electronico</label>
+        <input type="email" placeholder="correo@ejemplo.com" required>
+
+        <label>Telefono</label>
+        <input type="tel" placeholder="1234567890" required>
+
+        <label>Fecha de nacimiento</label>
+        <input type="date" required>
+
+        <label>Sexo</label>
+        <select required>
+            <option value="">Selecciona</option>
+            <option>Masculino</option>
+            <option>Femenino</option>
+            <option>Otro</option>
+        </select>
+
+        <label>Carrera de interes</label>
+        <select required>
+            <option value="">Selecciona una carrera</option>
+            <option>Ingenieria Industrial</option>
+            <option>Ingenieria Civil</option>
+            <option>Ingenieria En Sistemas</option>
+            <option>Ingenieria Mecanica</option>
+			<option>Ingenieria Electronica</option>
+			<option>Ingenieria Ambiental</option>
+			<option>Ingenieria De Software</option>
+			<option>Ingenieria En Telecomunicaciones</option>
+			<option>Licenciatura En Derecho</option>
+            <option>Licenciatura En Psicologia</option>
+			<option>Licenciatura En Administracion</option>
+			<option>Licenciatura En Contaduria</option>
+			<option>Licenciatura En Mercadotecnia</option>
+			<option>Licenciatura En Arquitectura</option>
+			<option>Licenciatura En Enfermeria</option>
+
+        </select>
+
+        <label>Direccion</label>
+        <input type="text" placeholder="Tu direccion">
+
+        <button type="submit">Inscribirme</button>
+    </form>
+</div>
+
+</body>
+</html>
